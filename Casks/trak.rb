@@ -12,6 +12,12 @@ cask "trak" do
 
   app "Trak.app"
 
+  postflight do
+    system_command "xattr",
+                   args: ["-cr", "#{appdir}/Trak.app"],
+                   sudo: true,
+                   must_succeed: false
+  end
   zap trash: [
     "~/Library/Application Support/Trak",
     "~/Library/Preferences/com.trak.desktop.plist",
