@@ -1,6 +1,6 @@
 cask "trak" do
   version "1.1.16"
-  sha256 "24c7b971e730a85831e24df3467ee3332167c061d17d239d998917f1c8c26d6f"
+  sha256 "2559d61a940ed12955fe78bf666aafd48d94cac750ee3b5b51d2e08bfe1ed593"
 
   url "https://github.com/Saarthak1234/trak/releases/download/v#{version}/Trak-#{version}-arm64.dmg"
   name "Trak"
