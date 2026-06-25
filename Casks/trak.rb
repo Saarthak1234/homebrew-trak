@@ -10,12 +10,12 @@ cask "trak" do
   depends_on formula: "mpv"
   depends_on formula: "yt-dlp"
 
-  app "Trak.app"
+  app "Trak.app", target: File.expand_path("~/Desktop/Trak.app")
 
   postflight do
     system_command "xattr",
-                   args: ["-cr", "#{appdir}/Trak.app"],
-                   sudo: true,
+                   args: ["-cr", File.expand_path("~/Desktop/Trak.app")],
+                   sudo: false,
                    must_succeed: false
   end
   zap trash: [
